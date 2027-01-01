@@ -1,0 +1,12 @@
+@media (min-width: 960px) {
+  #shell {max-width: 800px; padding-left: 160px; box-sizing: content-box}
+  nav {left: calc(50% - 464px); right: auto; top: 84px; bottom: auto;
+       width: 144px; flex-direction: column; border: 1px solid var(--line);
+       border-radius: 20px; padding: 10px}
+  nav button {flex: none; flex-direction: row; justify-content: flex-start;
+              width: 100%; padding-left: 10px; font-size: 15px; gap: 10px}
+  nav button:hover {background: var(--mint); border-radius: 12px}
+}
+@media (display-mode: standalone) {
+  nav {padding-bottom: max(10px, env(safe-area-inset-bottom))}
+}
